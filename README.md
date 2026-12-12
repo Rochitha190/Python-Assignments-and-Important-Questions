@@ -69,15 +69,15 @@ This repository contains Python practical assignments, important questions, prog
 Python-Assignments-and-Important-Questions/
 │
 ├── Assignments/
-│   ├── Day-01/
-│   ├── Day-02/
-│   ├── Day-03/
+│   ├── Assignment-01/
+│   ├── Assignment-02/
+│   ├── Assignment-03/
 │   └── ...
 │
 ├── Important-Questions/
-│   ├── Theory-Questions/
-│   ├── Programming-Questions/
-│   └── Interview-Questions/
+│   ├── Important-Questions-01/
+│   ├── Important-Questions-02/
+│   └── important-Questions-03/
 │
 └── README.md
 ```
